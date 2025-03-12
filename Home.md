@@ -14,6 +14,7 @@ Example definition (`style.css`):
   --onax-blue: cornflowerblue;
   --font-main: "Lato", sans-serif; /* sans-serf is defined to be the backup, if the Lato doesn't load properly or if Google is down. */
   --font-heading: "Josefin Sans", sans-serif;
+  --font-mono: "Fira Mono", monospace;
 }
 ```
 >#### Accessing Base Variables
