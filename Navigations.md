@@ -1,0 +1,2 @@
+># Website Navigation
+Website navigation refers to the system of menus, links, and interactive elements that allow users to move between different sections or pages of a website easily. Good navigation enhances user experience (UX), accessibility, and SEO by making content discoverable and structured logically.
