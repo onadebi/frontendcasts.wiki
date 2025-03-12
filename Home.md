@@ -12,5 +12,16 @@ Example definition (`style.css`):
   --black: #00000;
   --white: #fff;
   --onax-blue: cornflowerblue;
+  --font-main: "Lato", sans-serif; /* sans-serf is defined to be the backup, if the Lato doesn't load properly or if Google is down. */
+  --font-heading: "Josefin Sans", sans-serif;
 }
 ```
+>#### Accessing Base Variables
+The variables defined in the `:root` can then be accessed any that is linked with the definition (either by inline or linked stylesheet) in the format below:
+```css
+.colors > *{
+  width:50px;
+  height: 50px;
+  border: 5px solid var(--onax-blue);
+}
+``` 
