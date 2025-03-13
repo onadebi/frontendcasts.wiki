@@ -1,7 +1,7 @@
 >## Media Queries
 CSS media queries allow web pages to apply different styles depending on the device’s screen size, resolution, or other properties. They are a key part of responsive web design, ensuring a webpage looks good on different screen sizes.
 
-### Syntax of a Media Query
+### <u>Syntax of a Media Query</u>
 A media query consists of:
 
 1. @media keyword
@@ -15,7 +15,7 @@ Basic Syntax:
 ```
 
 If no media type is specified in a media query, the default is `all`.
-### Common Media Types in CSS
+### <u>Common Media Types in CSS</u>
 | Media Type | Description |
 |------------|------------|
 | all        | Default. Applies to all devices. |
@@ -23,7 +23,7 @@ If no media type is specified in a media query, the default is `all`.
 | print      | Used for print preview and printed documents. |
 | speech     | Used for screen readers (text-to-speech devices). |
 
-### Common Media Query Breakpoints
+### <u>Common Media Query Breakpoints</u>
 Some commonly used breakpoints for responsive design:
 ```css
 /* Extra small devices (phones) */
