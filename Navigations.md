@@ -36,3 +36,14 @@ ul > li a:hover{
     color: var(--primary);
 }
 ```
+
+
+>## Notes
+
+### SVGs
+When working with SVGs, the CSS property used to change their color is the `fill` property.
+```css
+nav > svg {
+  fill: var(--primary);
+}
+```
