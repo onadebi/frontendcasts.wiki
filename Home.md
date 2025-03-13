@@ -25,7 +25,7 @@ Example definition (`style.css`):
   --h6: var(--base-size); /* You can assign variables to variables. Only make sure they are defined before they are called. */
 }
 ```
->#### Accessing Base Variables
+>### Accessing Base Variables
 The variables defined in the `:root` can then be accessed any that is linked with the definition (either by inline or linked stylesheet) in the format below:
 ```css
 
