@@ -1,4 +1,4 @@
-># CSS Base Variales
+># CSS Base Variables
 
 When starting a new project, it's recommended that common styles be defined as base properties in a `CSS` file to centralize your definitions. the purpose and advantage of this is to have a common source of reference where you can easily make, update and track changes.
 
@@ -55,7 +55,10 @@ h1,h2,h3,h4,h5,h6{
 }
 
 ``` 
+<br/>
 
->#### REM
+># Notes:
+If in doubt or not sure about the extent of an element, wrap it with a visible CSS border, to get a visual clue on what is causing any unexpected behavior.
+>### REM
 This represents relative length unit in CSS that is based on the root element's (<html>) font size. Unlike EM, which is relative to the font size of its parent element, REM always refers to the root element's font size (`html { font-size: 16px; }` by default in most browsers).
 
